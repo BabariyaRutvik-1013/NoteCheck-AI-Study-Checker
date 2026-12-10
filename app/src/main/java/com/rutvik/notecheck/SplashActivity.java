@@ -48,7 +48,7 @@ public class SplashActivity extends AppCompatActivity {
      */
     private void navigateNext(){
         if (isFinishing() || isDestroyed()) return;
-        Intent intent = new Intent(SplashActivity.this, MainActivity.class);
+        Intent intent = new Intent(SplashActivity.this, OnBoardingActivity.class);
         startActivity(intent);
         finish();
     }
