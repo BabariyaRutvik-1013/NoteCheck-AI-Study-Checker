@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NoteCheck" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- brand Primary color -->
+        <item name="colorPrimary">@color/brand_primary</item>
+
+        <!-- Default screen background and primary text colors -->
+        <item name="android:colorBackground">@color/splash_bg</item>
+        <item name="colorOnBackground">@color/splash_text_primary</item>
+        <item name="colorOnSurface">@color/splash_text_primary</item>
+
+        <!-- status bar -->
+        <item name="android:statusBarColor">@color/splash_bg</item>
+        <item name="android:navigationBarColor">@color/splash_bg</item>
+
+        <!-- dark status bar in light mode -->
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.NoteCheck" parent="Base.Theme.NoteCheck" />
+</resources>

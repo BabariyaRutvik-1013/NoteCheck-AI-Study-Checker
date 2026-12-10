@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NoteCheck" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+        <item name="colorPrimary">@color/brand_primary</item>
+        <!-- Default screen background and primary text colors (Dark Mode) -->
+        <item name="android:colorBackground">@color/splash_bg</item>
+        <item name="colorOnBackground">@color/splash_text_primary</item>
+        <item name="colorOnSurface">@color/splash_text_primary</item>
+
+        <!-- Seamless status bar and navigation bar matching Dark Mode background -->
+        <item name="android:statusBarColor">@color/splash_bg</item>
+        <item name="android:navigationBarColor">@color/splash_bg</item>
+
+        <!-- False = white status bar icons on dark background -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+</resources>

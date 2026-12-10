@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NoteCheck</string>
+
+    <!-- ==================== SPLASH SCREEN STRINGS ==================== -->
+    <!-- Splash screen main brand title -->
+    <string name="splash_title">NoteCheck</string>
+
+    <!-- Splash screen subtitle tagline -->
+    <string name="splash_tagline">AI Study Checker • Pinpoint Every Mistake</string>
+
+    <!-- Accessibility description for Splash logo icon -->
+    <string name="cd_splash_logo">NoteCheck App Logo</string>
+
+
+</resources>

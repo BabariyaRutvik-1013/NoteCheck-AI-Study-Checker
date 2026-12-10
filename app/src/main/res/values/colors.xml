@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--================= Splash Screen ===============-->
+
+    <!-- Primary brand color: Used for Splash progress bar indicator and radial glow -->
+    <color name="brand_primary">#4F46E5</color>
+
+    <!-- Splash screen root background color -->
+    <color name="splash_bg">#F8FAFC</color>
+
+    <!-- Splash "NoteCheck" title text color -->
+    <color name="splash_text_primary">#0F172A</color>
+
+    <!-- Splash tagline subtitle text color -->
+    <color name="splash_text_secondary">#475569</color>
+
+    <!-- Splash linear progress bar background track color -->
+    <color name="splash_progress_track">#E2E8F0</color>
+
+    <!-- Splash radial glow colors behind the logo (Light Mode) -->
+    <color name="splash_glow_start">#2E4F46E5</color>     <!-- 18% opacity Indigo at center -->
+    <color name="splash_glow_center">#144F46E5</color>    <!-- 8% opacity Indigo in middle -->
+    <color name="splash_glow_end">#004F46E5</color>       <!-- 0% transparent at outer edge -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
