@@ -6,7 +6,7 @@
     <color name="brand_primary">#818CF8</color>
 
     <!-- Splash screen root background color (Dark) -->
-    <color name="splash_bg">#0F172A</color>
+    <color name="screen_bg">#0F172A</color>
 
     <!-- Splash "NoteCheck" title text color (Dark) -->
     <color name="splash_text_primary">#F8FAFC</color>
@@ -21,4 +21,26 @@
     <color name="splash_glow_start">#38818CF8</color>     <!-- 22% opacity Indigo at center (Dark) -->
     <color name="splash_glow_center">#1A818CF8</color>    <!-- 10% opacity Indigo in middle (Dark) -->
     <color name="splash_glow_end">#00818CF8</color>       <!-- 0% transparent at outer edge (Dark) -->
+
+    <!-- Card & Container surfaces (Dark Mode) -->
+    <color name="surface_card">#1E293B</color>             <!-- Illustration cards, step badge, unselected chips -->
+    <color name="surface_alt">#0B1120</color>              <!-- Equation step rows & subtle inner boxes -->
+    <color name="card_border">#334155</color>              <!-- 1dp outline border on cards & unselected chips -->
+    <!-- Selected / Active soft tint & text on primary button (Dark Mode) -->
+    <color name="brand_primary_soft">#312E81</color>       <!-- Selected Class/Language card & AI Checked pill -->
+    <color name="on_primary">#0F172A</color>               <!-- Text & icon color on brand_primary buttons/chips -->
+    <!-- Semantic status colors (Dark Mode) -->
+    <color name="accent_green">#34D399</color>             <!-- "OK" / "Red to Green" verified text & check -->
+    <color name="accent_green_soft">#064E3B</color>        <!-- Verified green badge background -->
+    <color name="accent_red">#F87171</color>               <!-- "Pin #2 • Sign Error" pill background -->
+    <color name="accent_red_soft">#7F1D1D</color>          <!-- Mistake step row background -->
+    <color name="accent_amber">#FBBF24</color>             <!-- "Repeated Mistake Alert" warning title -->
+    <color name="accent_amber_soft">#451A03</color>        <!-- Repeated Mistake Alert card background -->
+
+    <!-- Page indicator inactive dots (Dark Mode) -->
+    <color name="dot_inactive">#334155</color>             <!-- Inactive Onboarding ViewPager dots -->
+
+
+
+
 </resources>

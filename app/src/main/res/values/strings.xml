@@ -11,5 +11,65 @@
     <!-- Accessibility description for Splash logo icon -->
     <string name="cd_splash_logo">NoteCheck App Logo</string>
 
+    <!--=============================On boarding  screen ================================ -->
+    <!-- Top navigation & bottom CTA controls -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_step_format">%1$d of 4</string>
+
+    <!-- Slide 1: Exact Line Mistakes -->
+    <string name="onb_slide1_title">Pinpoint Exact Line Mistakes</string>
+    <string name="onb_slide1_desc">AI scans your handwritten steps and marks the exact line where a formula or sign went wrong.</string>
+    <string name="onb_slide1_subject">Maths • Quadratic Eq.</string>
+    <string name="onb_slide1_badge">AI Checked</string>
+    <string name="onb_slide1_step1">1.  2x + 5 = 15</string>
+    <string name="onb_slide1_ok">✓ OK</string>
+    <string name="onb_slide1_step2">2.  2x = 15 + 5</string>
+    <string name="onb_slide1_pin">Pin #2 • Sign Error</string>
+    <string name="onb_slide1_step3">3.  x = 10  (Should be 5)</string>
+
+    <!-- Slide 2: Zero-Fake Textbook Tutor -->
+    <string name="onb_slide2_title">Zero-Fake Textbook Tutor</string>
+    <string name="onb_slide2_desc">Explanations are strictly locked to your own school or college PDFs with exact page citations.</string>
+    <string name="onb_slide2_book">NCERT Physics • Ch. 4</string>
+    <string name="onb_slide2_page">Page 82 • Section 4.3 (Method Locked)</string>
+    <string name="onb_slide2_method_label">Textbook Method:</string>
+    <string name="onb_slide2_formula">F = q(v × B) = qvB sin θ</string>
+    <string name="onb_slide2_verified">✓ Zero-Fake • Exact Page Citation</string>
+
+    <!-- Slide 3: Repeated Mistake Memory -->
+    <string name="onb_slide3_title">Never Repeat a Mistake</string>
+    <string name="onb_slide3_desc">Personal mistake memory warns you on repeated error patterns and fixes them with 2-minute drills.</string>
+    <string name="onb_slide3_alert_title">⚠ Repeated Mistake Alert</string>
+    <string name="onb_slide3_alert_desc">Same sign-flip error made on 12 Nov &amp; 25 Nov.</string>
+    <string name="onb_slide3_drill_title">2-Min Micro-Drill</string>
+    <string name="onb_slide3_drill_badge">Red → Green ✓</string>
+
+    <!-- Slide 4: Student Profile & Syllabus Setup -->
+    <string name="onb_setup_title">Personalize Your Study</string>
+    <string name="onb_setup_desc">Select your syllabus, subjects &amp; explanation language</string>
+    <string name="onb_label_class">Class / Course</string>
+    <string name="onb_class_school">School (9-12)</string>
+    <string name="onb_class_jee">JEE / NEET</string>
+    <string name="onb_class_gtu">GTU / College</string>
+    <string name="onb_label_subjects">Your Subjects (Select 1 or more)</string>
+    <string name="onb_sub_maths">Maths</string>
+    <string name="onb_sub_physics">Physics</string>
+    <string name="onb_sub_chemistry">Chemistry</string>
+    <string name="onb_sub_biology">Biology</string>
+    <string name="onb_sub_it">IT / CS</string>
+    <string name="onb_sub_english">English</string>
+    <string name="onb_sub_social">Social Sci</string>
+    <string name="onb_sub_accountancy">Accountancy</string>
+    <string name="onb_label_language">AI Explanation Language</string>
+    <string name="onb_lang_en">English</string>
+    <string name="onb_lang_gu">ગુજરાતી</string>
+    <string name="onb_lang_hi">हिन्दी</string>
+    <string name="onb_error_select_subject">Please select at least 1 subject</string>
+
+
+
+
 
 </resources>

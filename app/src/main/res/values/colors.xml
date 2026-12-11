@@ -7,7 +7,8 @@
     <color name="brand_primary">#4F46E5</color>
 
     <!-- Splash screen root background color -->
-    <color name="splash_bg">#F8FAFC</color>
+    <color name="screen_bg">#F8FAFC</color>
+    <color name="splash_bg">@color/screen_bg</color>
 
     <!-- Splash "NoteCheck" title text color -->
     <color name="splash_text_primary">#0F172A</color>
@@ -25,4 +26,27 @@
 
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ============================ On boarding screen====================== -->
+
+    <!-- Card & Container surfaces -->
+    <color name="surface_card">#FFFFFF</color><!-- Illustration cards, step badge, unselected chips -->
+    <color name="surface_alt">#F1F5F9</color>              <!-- Equation step rows & subtle inner boxes -->
+    <color name="card_border">#E2E8F0</color>              <!-- 1dp outline border on cards & unselected chips -->
+    <!-- Selected / Active soft tint & text on primary button -->
+    <color name="brand_primary_soft">#EEF2FF</color>       <!-- Selected Class/Language card & AI Checked pill -->
+    <color name="on_primary">#FFFFFF</color>               <!-- Text & icon color on brand_primary buttons/chips -->
+    <!-- Semantic status colors (Correct / Mistake / Repeated Warning) -->
+    <color name="accent_green">#10B981</color>             <!-- "OK" / "Red to Green" verified text & check -->
+    <color name="accent_green_soft">#ECFDF5</color>        <!-- Verified green badge background -->
+    <color name="accent_red">#EF4444</color>               <!-- "Pin #2 • Sign Error" pill background -->
+    <color name="accent_red_soft">#FEF2F2</color>          <!-- Mistake step row background -->
+    <color name="accent_amber">#D97706</color>             <!-- "Repeated Mistake Alert" warning title -->
+    <color name="accent_amber_soft">#FFFBEB</color>        <!-- Repeated Mistake Alert card background -->
+
+    <!-- Page indicator inactive dots -->
+    <color name="dot_inactive">#CBD5E1</color>             <!-- Inactive Onboarding ViewPager dots -->
+
+
+
 </resources>
